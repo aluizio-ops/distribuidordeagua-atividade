@@ -1,0 +1,22 @@
+ÁGUA FORTE — SITE INSTITUCIONAL
+
+Arquivos:
+- index.html
+- sobre.html
+- politica-privacidade.html
+- termos-de-uso.html
+- css/style.css
+- img/ (imagens fornecidas)
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra index.html no navegador.
+3. Para publicar, envie todos os arquivos mantendo a estrutura de pastas para sua hospedagem.
+
+Observações antes de anunciar:
+- Troque https://www.seudominio.com.br/ pela URL real do domínio no canonical de index.html.
+- Confirme os dados cadastrais e a situação da empresa em fonte oficial antes de publicar.
+- O telefone, WhatsApp, preços, marcas, área de entrega e condições comerciais não foram inventados; adicione-os apenas se forem canais/condições reais.
+- A política de privacidade deve ser ajustada se instalar Google Ads tags, Analytics, pixels, formulários ou cookies adicionais. Configure também o consentimento de cookies quando aplicável.
+- Os documentos jurídicos são modelos iniciais e precisam de revisão conforme as práticas reais da empresa.
+- Bootstrap e Bootstrap Icons são carregados por CDN; a visualização completa requer conexão com a internet.
